@@ -1,0 +1,71 @@
+<svg width="960" height="230" viewBox="0 0 960 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 20) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 220) rotate(-30) scale(300 180)">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="36" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="60%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#glowIndigo)"/>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#glowEmerald)"/>
+
+  <!-- Grade geométrica sutil à direita -->
+  <g opacity="0.12" stroke="#818cf8" stroke-width="1">
+    <line x1="740" y1="24" x2="740" y2="206"/>
+    <line x1="790" y1="24" x2="790" y2="206"/>
+    <line x1="840" y1="24" x2="840" y2="206"/>
+    <line x1="890" y1="24" x2="890" y2="206"/>
+    <line x1="710" y1="65" x2="925" y2="65"/>
+    <line x1="710" y1="115" x2="925" y2="115"/>
+    <line x1="710" y1="165" x2="925" y2="165"/>
+  </g>
+
+  <!-- Eyebrow -->
+  <circle cx="44" cy="46" r="4.5" fill="#34d399"/>
+  <text x="58" y="50" fill="#a5b4fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6">
+    CIBERSEGURANÇA · ENGENHARIA DE SOFTWARE · IA APLICADA
+  </text>
+
+  <!-- Nome -->
+  <text x="38" y="98" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6">
+    Alexandre Dinis
+  </text>
+
+  <!-- Linha de destaque -->
+  <rect x="38" y="112" width="180" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Subtítulo -->
+  <text x="38" y="144" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    Defesa Cibernética (FIAP · Último Ano) · Desenvolvedor Full-Stack &amp; Desktop · Oroboros Technology
+  </text>
+
+  <!-- Pílulas inferiores -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="38" y="168" width="166" height="28" rx="14" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.55"/>
+    <text x="121" y="186" text-anchor="middle" fill="#c7d2fe">Sistemas em Produção</text>
+
+    <rect x="214" y="168" width="194" height="28" rx="14" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="311" y="186" text-anchor="middle" fill="#a7f3d0">AppSec &amp; Secure by Design</text>
+
+    <rect x="418" y="168" width="176" height="28" rx="14" fill="#1f2430" stroke="#30363d"/>
+    <text x="506" y="186" text-anchor="middle" fill="#e2e8f0">IA Aplicada &amp; Agentes</text>
+
+    <rect x="604" y="168" width="134" height="28" rx="14" fill="#1f2430" stroke="#30363d"/>
+    <text x="671" y="186" text-anchor="middle" fill="#e2e8f0">Linux · 5+ anos</text>
+  </g>
+</svg>
